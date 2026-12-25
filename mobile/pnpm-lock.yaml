@@ -31,7 +31,7 @@ importers:
         version: 7.0.5(expo@52.0.42(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@expo/metro-runtime@4.0.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)
       expo-router:
         specifier: ~4.0.20
-        version: 4.0.20(f664da6d5a31c6a1c1eb44164c502c25)
+        version: 4.0.20(d6d9d4d8f60cab146dcdb5e21672e42b)
       expo-sharing:
         specifier: ~13.0.1
         version: 13.0.1(expo@52.0.42(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@expo/metro-runtime@4.0.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1))
@@ -51,8 +51,8 @@ importers:
         specifier: 4.14.1
         version: 4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       react-native-screens:
-        specifier: ~4.4.0
-        version: 4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+        specifier: ~4.31.0
+        version: 4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       socket.io-client:
         specifier: ^4.1.2
         version: 4.8.1(supports-color@8.1.1)
@@ -3370,8 +3370,8 @@ packages:
       react: '*'
       react-native: '*'
 
-  react-native-screens@4.4.0:
-    resolution: {integrity: sha512-c7zc7Zwjty6/pGyuuvh9gK3YBYqHPOxrhXfG1lF4gHlojQSmIx2piNbNaV+Uykj+RDTmFXK0e/hA+fucw/Qozg==}
+  react-native-screens@4.31.0:
+    resolution: {integrity: sha512-PbTiP2fN+KTgTOYNnM1f+z2vmK7N67upknSDXw/gIwYynbGX70Ghe/gdFsu6ABuEfbwTAg87Pue5fd7vpLPLBw==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -4176,7 +4176,7 @@ snapshots:
 
   '@babel/helper-annotate-as-pure@7.27.3':
     dependencies:
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
 
   '@babel/helper-compilation-targets@7.27.0':
     dependencies:
@@ -4268,7 +4268,7 @@ snapshots:
   '@babel/helper-member-expression-to-functions@7.28.5(supports-color@8.1.1)':
     dependencies:
       '@babel/traverse': 7.29.0(supports-color@8.1.1)
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
     transitivePeerDependencies:
       - supports-color
 
@@ -4310,7 +4310,7 @@ snapshots:
 
   '@babel/helper-optimise-call-expression@7.27.1':
     dependencies:
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
 
   '@babel/helper-plugin-utils@7.26.5': {}
 
@@ -4362,7 +4362,7 @@ snapshots:
   '@babel/helper-skip-transparent-expression-wrappers@7.27.1(supports-color@8.1.1)':
     dependencies:
       '@babel/traverse': 7.29.0(supports-color@8.1.1)
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
     transitivePeerDependencies:
       - supports-color
 
@@ -4392,9 +4392,9 @@ snapshots:
 
   '@babel/helper-wrap-function@7.28.6(supports-color@8.1.1)':
     dependencies:
-      '@babel/template': 7.28.6
+      '@babel/template': 7.29.17
       '@babel/traverse': 7.29.0(supports-color@8.1.1)
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
     transitivePeerDependencies:
       - supports-color
 
@@ -4738,7 +4738,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.6(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.28.6
-      '@babel/template': 7.28.6
+      '@babel/template': 7.29.17
 
   '@babel/plugin-transform-destructuring@7.25.9(@babel/core@7.29.6(supports-color@8.1.1))':
     dependencies:
@@ -4889,7 +4889,7 @@ snapshots:
       '@babel/core': 7.29.6(supports-color@8.1.1)
       '@babel/helper-module-transforms': 7.28.6(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.28.6
-      '@babel/helper-validator-identifier': 7.28.5
+      '@babel/helper-validator-identifier': 7.29.20
       '@babel/traverse': 7.29.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
@@ -5285,7 +5285,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.6(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.28.6
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.20
       esutils: 2.0.3
 
   '@babel/preset-react@7.26.3(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1)':
@@ -5969,7 +5969,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.3.20
 
-  ? '@react-navigation/bottom-tabs@7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)'
+  ? '@react-navigation/bottom-tabs@7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)'
   : dependencies:
       '@react-navigation/elements': 2.3.3(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       '@react-navigation/native': 7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
@@ -5977,7 +5977,7 @@ snapshots:
       react: 18.3.1
       react-native: 0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)
       react-native-safe-area-context: 4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
-      react-native-screens: 4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+      react-native-screens: 4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
     transitivePeerDependencies:
       - '@react-native-masked-view/masked-view'
 
@@ -6000,14 +6000,14 @@ snapshots:
       react-native: 0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)
       react-native-safe-area-context: 4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
 
-  ? '@react-navigation/native-stack@7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)'
+  ? '@react-navigation/native-stack@7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)'
   : dependencies:
       '@react-navigation/elements': 2.3.3(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       '@react-navigation/native': 7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       react: 18.3.1
       react-native: 0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)
       react-native-safe-area-context: 4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
-      react-native-screens: 4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+      react-native-screens: 4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       warn-once: 0.1.1
     transitivePeerDependencies:
       - '@react-native-masked-view/masked-view'
@@ -6897,14 +6897,14 @@ snapshots:
     dependencies:
       invariant: 2.2.4
 
-  expo-router@4.0.20(f664da6d5a31c6a1c1eb44164c502c25):
+  expo-router@4.0.20(d6d9d4d8f60cab146dcdb5e21672e42b):
     dependencies:
       '@expo/metro-runtime': 4.0.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))
       '@expo/server': 0.5.3(supports-color@8.1.1)
       '@radix-ui/react-slot': 1.0.1(react@18.3.1)
-      '@react-navigation/bottom-tabs': 7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+      '@react-navigation/bottom-tabs': 7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       '@react-navigation/native': 7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
-      '@react-navigation/native-stack': 7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+      '@react-navigation/native-stack': 7.3.5(@react-navigation/native@7.1.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-safe-area-context@4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native-screens@4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       client-only: 0.0.1
       expo: 52.0.42(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@expo/metro-runtime@4.0.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1)
       expo-constants: 17.0.8(expo@52.0.42(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@expo/metro-runtime@4.0.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)(supports-color@8.1.1))(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -6913,7 +6913,7 @@ snapshots:
       react-native-helmet-async: 2.0.4(react@18.3.1)
       react-native-is-edge-to-edge: 1.1.6(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       react-native-safe-area-context: 4.14.1(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
-      react-native-screens: 4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
+      react-native-screens: 4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1)
       schema-utils: 4.3.0
       semver: 7.6.3
       server-only: 0.0.1
@@ -8160,7 +8160,7 @@ snapshots:
       react: 18.3.1
       react-native: 0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1)
 
-  react-native-screens@4.4.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1):
+  react-native-screens@4.31.0(react-native@0.76.8(@babel/core@7.29.6(supports-color@8.1.1))(@babel/preset-env@7.26.9(@babel/core@7.29.6(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@18.3.20)(react@18.3.1)(supports-color@8.1.1))(react@18.3.1):
     dependencies:
       react: 18.3.1
       react-freeze: 1.0.4(react@18.3.1)
